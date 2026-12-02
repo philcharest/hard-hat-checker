@@ -1,0 +1,121 @@
+{
+  "country": {
+    "id": "ca",
+    "en": "Canada",
+    "fr": "Canada"
+  },
+  "organizations": [
+    {
+      "id": "general",
+      "en": "General guidance",
+      "fr": "Conseils généraux"
+    },
+    {
+      "id": "ccq",
+      "en": "CCQ — Quebec",
+      "fr": "CCQ — Québec"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Commission de la construction du Québec (CCQ)",
+      "url": "https://www.ccq.org/"
+    },
+    {
+      "name": "CNESST — Santé et sécurité du travail",
+      "url": "https://www.cnesst.gouv.qc.ca/fr/prevention-securite"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "footwear",
+      "number": "01",
+      "standard": "CSA Z195",
+      "icon": "↗",
+      "en": {
+        "category": "Footwear",
+        "title": "Protective boots",
+        "description": "Choose Grade 1 footwear with a steel or composite toe and puncture-resistant sole.",
+        "check": "Look for the green triangle patch. An Ω marking is relevant for electrical hazards."
+      },
+      "fr": {
+        "category": "Chaussures",
+        "title": "Bottes de protection",
+        "description": "Choisissez des chaussures de grade 1 avec un embout en acier ou en composite et une semelle résistante à la perforation.",
+        "check": "Recherchez le triangle vert. Le symbole Ω concerne les risques électriques."
+      }
+    },
+    {
+      "id": "head",
+      "number": "02",
+      "standard": "CSA Z94.1",
+      "icon": "⌂",
+      "en": {
+        "category": "Head protection",
+        "title": "Hard hat",
+        "description": "Class E is the electrical class noted in this guide. Select the class and type for your actual hazards.",
+        "check": "The submitted brief recommends Type II with a chin strap; confirm this against site rules and your hazard assessment."
+      },
+      "fr": {
+        "category": "Protection de la tête",
+        "title": "Casque de sécurité",
+        "description": "La classe E est la classe électrique mentionnée dans ce guide. Choisissez la classe et le type selon les risques réels.",
+        "check": "Le document initial recommande le type II avec jugulaire; vérifiez selon les règles du chantier et votre évaluation des risques."
+      }
+    },
+    {
+      "id": "eyes",
+      "number": "03",
+      "standard": "CSA Z94.3",
+      "icon": "◉",
+      "en": {
+        "category": "Eye protection",
+        "title": "Safety glasses",
+        "description": "Wear safety glasses with side shields for protection from flying particles.",
+        "check": "For grinding, cutting, or chemical handling, the brief calls for a face shield over safety glasses—not instead of them."
+      },
+      "fr": {
+        "category": "Protection des yeux",
+        "title": "Lunettes de sécurité",
+        "description": "Portez des lunettes de sécurité avec protections latérales contre les projections.",
+        "check": "Pour le meulage, la coupe ou les produits chimiques, le document initial recommande une visière en plus des lunettes, et non à leur place."
+      }
+    },
+    {
+      "id": "visibility",
+      "number": "04",
+      "standard": "CSA Z96",
+      "icon": "✳",
+      "en": {
+        "category": "High visibility",
+        "title": "High-vis apparel",
+        "description": "Choose a Class 2 or Class 3 vest or shirt for the visibility conditions on your site.",
+        "check": "Check that the garment has retroreflective stripes, including the distinctive X pattern on the back described in the brief."
+      },
+      "fr": {
+        "category": "Haute visibilité",
+        "title": "Vêtement haute visibilité",
+        "description": "Choisissez un gilet ou un vêtement de classe 2 ou 3 adapté aux conditions de visibilité du chantier.",
+        "check": "Vérifiez les bandes rétroréfléchissantes, dont le X au dos décrit dans le document initial."
+      }
+    },
+    {
+      "id": "hands",
+      "number": "05",
+      "standard": null,
+      "icon": "✳",
+      "en": {
+        "category": "Hand protection",
+        "title": "Work gloves",
+        "description": "Match glove material and protection to the task, such as cut-resistant gloves for handling sharp materials.",
+        "check": "The brief gives ANSI Level 4 cut resistance as an example. Check the product's exact rating and the hazards it covers."
+      },
+      "fr": {
+        "category": "Protection des mains",
+        "title": "Gants de travail",
+        "description": "Adaptez le matériau et la protection des gants à la tâche, par exemple pour manipuler des matériaux tranchants.",
+        "check": "Le document initial donne le niveau ANSI 4 comme exemple. Vérifiez le niveau exact et les risques couverts."
+      }
+    }
+  ]
+}

@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Hard Hat Checker frontend
 
-## Getting Started
+The Next.js site provides English and French general PPE guidance. Its
+equipment data is in `data/guide.json`; it is based on the original project
+brief, not independently verified regulatory guidance. The CCQ selector points
+visitors to organizations to consult and does not claim that the checklist is
+CCQ-specific.
 
-First, run the development server:
+## Development
+
+Use Node.js 24 LTS and run:
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit `http://localhost:3000/en` or `http://localhost:3000/fr`. Run `npm test`
+and `npm run build` before submitting changes.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Products and operations
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+`data/products.json` contains manually supplied ASIN candidates grouped by
+trade and equipment category. The identifiers and certification claims in the
+source directory have not been independently verified against Amazon.ca or
+manufacturers. Do not treat inclusion as evidence of certification. Do not add
+Amazon prices or product content to Git. Product listings are not
+implemented or enabled: Amazon.ca Creators API access, permitted ranking
+fields, and the 12-hour cache's deletion and retention guarantees still need
+verification. Do not configure production credentials or deploy cached Amazon
+content until those gates are resolved.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The monthly source-ingestion job, scheduled cleanup and automatic VPS
+deployment are not implemented. CI checks the frontend on pull requests and
+pushes to `main` but does not deploy. See the repository README for the
+remaining deployment considerations.

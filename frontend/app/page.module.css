@@ -291,6 +291,41 @@
   line-height: 1.6;
 }
 
+.filters,
+.filterNote {
+  max-width: 1056px;
+  margin: 0 auto 20px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.filters label {
+  display: grid;
+  gap: 6px;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.filters select {
+  min-width: 200px;
+  padding: 10px;
+  border: 1px solid #9ba99e;
+  background: white;
+  color: var(--ink);
+  font: inherit;
+}
+
+.filterNote {
+  color: #35413b;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
 .cardGrid {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -420,6 +455,38 @@
   color: #56625b;
   font-size: 12px;
   line-height: 1.65;
+}
+
+.sourcesTitle {
+  margin-top: 16px;
+  font-size: 12px;
+}
+
+.sources {
+  padding-left: 18px;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.sources a {
+  text-decoration: underline;
+}
+
+.productNotice {
+  max-width: 1056px;
+  margin: 0 auto 70px;
+  padding: 0 24px;
+}
+
+.productNotice h2 {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.productNotice p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
 }
 
 .footer {

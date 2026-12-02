@@ -1,0 +1,25 @@
+{
+  "marketplace": "www.amazon.ca",
+  "trades": [
+    {
+      "id": "electrician",
+      "en": "Electrician",
+      "fr": "Électricien",
+      "categories": {
+        "eyes": ["B089R1M991", "B00AEXKR4C", "B003OBZ64M", "B006WPSUXA"],
+        "head": ["B071G2G1Z1", "B004F7N4D8", "B08LMRLH8M", "B0079XUPDU", "B004F7MSL8"],
+        "visibility": ["B01D78N820", "B0892B1Z87", "B00CY9XG90", "B0140V9I54", "B007I7N6O6"]
+      }
+    },
+    {
+      "id": "plumber",
+      "en": "Plumber",
+      "fr": "Plombier",
+      "categories": {
+        "eyes": ["B0052D96FA", "B08F22K6N8", "B0001YXFFF", "B01A12M49W", "B01G87SZK4"],
+        "head": ["B09WJSZLXN", "B0079XUZZY", "B0058I8K7K", "B00N9W7ZRE", "B01D2XSWPY"],
+        "visibility": ["B0892D5Z9V", "B01D78N40G", "B0098MXU6I", "B00C3D7S9E", "B01B6Z7RHY"]
+      }
+    }
+  ]
+}
